@@ -373,7 +373,7 @@ function renderPdfStage() {
           <div class="cv-sidebar-kicker">Contact</div>
           <div class="cv-sidebar-lines">
             <div>rokadeajay85@gmail.com</div>
-            <div>linkedin.com/in/ajay-rokade</div>
+            <div><a href="https://www.linkedin.com/in/ajay-rokade/" target="_blank" rel="noreferrer" style="text-decoration:underline;">linkedin.com/in/ajay-rokade</a></div>
             <div>patseer.com</div>
           </div>
         </div>
